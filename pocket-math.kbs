@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL2","id":"pocket-math","revision":1,"name":"Pocket Math","pages":[{"draw":["t,4,4,Choose number","v,50,24,0","t,4,48,NAV +1 / OK x2"],"nav":["a,0,1"],"ok":["m,0,2","g,1"]},{"draw":["t,4,4,Result","v,50,24,0","t,4,48,NAV +1 / OK reset"],"nav":["a,0,1"],"ok":["z"]}],"permissions":["display","touch"]}

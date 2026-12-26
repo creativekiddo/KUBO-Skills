@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL2","id":"clock-tone","revision":1,"name":"Clock & Tone","pages":[{"draw":["T,16,12,2","D,34,40","t,3,52,OK preview tone"],"nav":[],"ok":["h,1"]}],"permissions":["display","touch","clock","tone"]}
