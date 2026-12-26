@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL2","id":"counter","revision":1,"name":"Counter","pages":[{"draw":["t,5,5,KUBO Counter","v,50,24,0","t,5,49,NAV +1 / OK reset"],"nav":["a,0,1"],"ok":["z"]}],"permissions":["display","touch"]}
