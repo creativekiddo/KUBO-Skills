@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL3","id":"kubo-connect","revision":1,"name":"KUBO Connect","pages":[{"draw":["r,0,0,128,64","t,4,4,KUBO Connect","l,3,15,124,15","t,4,24,Call / WhatsApp","t,4,47,OK ask phone","r,105,19,15,22","l,109,37,116,37"],"nav":[],"ok":["x,3"]}],"permissions":["display","touch","service"]}

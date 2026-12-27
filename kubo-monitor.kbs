@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL3","id":"kubo-monitor","revision":1,"name":"KUBO Monitor","pages":[{"draw":["r,0,0,128,64","t,4,4,KUBO Monitor","l,3,15,124,15","t,4,24,PC CPU RAM disk","t,4,47,OK ask PC","r,103,20,20,18","l,104,34,109,29","l,109,29,113,33","l,113,33,121,23"],"nav":[],"ok":["x,5"]}],"permissions":["display","touch","service"]}

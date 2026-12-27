@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL3","id":"kubo-briefing","revision":1,"name":"KUBO Briefing","pages":[{"draw":["r,0,0,128,64","t,4,4,KUBO Briefing","l,3,15,124,15","t,4,24,Time & events","t,4,47,OK ask portal","r,103,21,20,18","l,103,26,123,26","l,109,18,109,24","l,117,18,117,24"],"nav":[],"ok":["x,9"]}],"permissions":["display","touch","service"]}

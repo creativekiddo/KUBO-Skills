@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL3","id":"kubo-remote","revision":1,"name":"KUBO Remote","pages":[{"draw":["r,0,0,128,64","t,4,4,KUBO Remote","l,3,15,124,15","t,4,24,PC media keys","t,4,47,OK ask PC","r,103,20,20,15","l,113,35,113,39","l,107,39,119,39"],"nav":[],"ok":["x,4"]}],"permissions":["display","touch","service"]}

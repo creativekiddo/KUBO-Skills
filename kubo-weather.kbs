@@ -1,0 +1,1 @@
+{"format":"KUBOSKILL3","id":"kubo-weather","revision":1,"name":"KUBO Weather","pages":[{"draw":["r,0,0,128,64","t,4,4,KUBO Weather","l,3,15,124,15","t,4,24,Live weather","t,4,47,OK ask phone","c,112,29,6","l,112,18,112,20","l,112,38,112,40","l,101,29,104,29","l,120,29,123,29"],"nav":[],"ok":["x,1"]}],"permissions":["display","touch","service"]}
